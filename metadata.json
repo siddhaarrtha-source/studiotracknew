@@ -1,0 +1,6 @@
+{
+  "name": "StudioTrack",
+  "description": "High-density equipment and asset tracking management system for production studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

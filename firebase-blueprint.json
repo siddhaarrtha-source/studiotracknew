@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles with role-based access control (Studio Manager or Employee)",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "role": { "type": "string", "enum": ["Studio Manager", "Employee"] },
+        "department": { "type": "string" },
+        "avatar": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "lastLoginAt": { "type": "string" }
+      },
+      "required": ["uid", "email", "displayName", "role"]
+    },
+    "equipment": {
+      "title": "Equipment",
+      "description": "Studio audio, camera, and lighting inventory items",
+      "properties": {
+        "tag": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "model": { "type": "string" },
+        "serialNumber": { "type": "string" },
+        "status": { "type": "string" },
+        "condition": { "type": "string" },
+        "location": { "type": "string" },
+        "value": { "type": "number" }
+      }
+    },
+    "requests": {
+      "title": "Equipment Requests",
+      "description": "Checkout requests submitted by crew members",
+      "properties": {
+        "requestCode": { "type": "string" },
+        "equipmentName": { "type": "string" },
+        "employeeId": { "type": "string" },
+        "status": { "type": "string" }
+      }
+    }
+  }
+}
